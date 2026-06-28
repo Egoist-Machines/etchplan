@@ -1,0 +1,13 @@
+{
+  "name": "etchplan-mcp",
+  "version": "0.0.1",
+  "description": "Etchplan MCP server — let an agent invoke Etchplan (mine / compile / replay repeated workflows). (Name reservation; full release coming soon.)",
+  "license": "Apache-2.0",
+  "author": "Egoist Machines, Inc.",
+  "homepage": "https://github.com/Egoist-Machines/etchplan",
+  "repository": { "type": "git", "url": "git+https://github.com/Egoist-Machines/etchplan.git" },
+  "keywords": ["mcp", "model-context-protocol", "ai-agents", "llm", "etchplan", "tool-use"],
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "publishConfig": { "access": "public" }
+}

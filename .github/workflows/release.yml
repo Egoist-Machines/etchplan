@@ -1,0 +1,45 @@
+name: Release
+
+# Publishes to PyPI when a version tag (e.g. v0.1.0) is pushed.
+#
+# One-time setup before this can publish:
+#   1. Make the GitHub repo public (or keep private — trusted publishing works either way).
+#   2. On PyPI, configure a "trusted publisher" for this repo/workflow
+#      (https://docs.pypi.org/trusted-publishers/) — no API token or secret is then needed.
+#   3. Tag a release whose number matches pyproject's [project].version, e.g.:
+#        git tag -s v0.1.0 -m "v0.1.0" && git push origin v0.1.0
+#
+# The job verifies the tag matches the package version and runs the same build +
+# metadata checks as CI before publishing.
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write   # OIDC token for PyPI trusted publishing (no stored secret)
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+      - name: Verify tag matches package version
+        run: |
+          tag="${GITHUB_REF_NAME#v}"
+          pkg=$(grep -m1 '^version' pyproject.toml | sed -E 's/.*"([^"]+)".*/\1/')
+          if [ "$tag" != "$pkg" ]; then
+            echo "::error::tag $GITHUB_REF_NAME ($tag) does not match pyproject version $pkg"
+            exit 1
+          fi
+          echo "tag matches package version $pkg"
+      - name: Build wheel + sdist
+        run: uv build
+      - name: Validate package metadata
+        run: uvx twine check dist/*
+      - name: Publish to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1

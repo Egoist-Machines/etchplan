@@ -1,0 +1,62 @@
+[
+  {
+    "annotation_id": "mind2web_fixture_001",
+    "website": "example_search",
+    "domain": "search",
+    "subdomain": "products",
+    "confirmed_task": "Find a product and open the result page.",
+    "actions": [
+      {
+        "operation": "CLICK",
+        "value": null,
+        "pos_candidates": [
+          {
+            "tag": "input",
+            "attributes": {
+              "type": "search",
+              "role": "searchbox"
+            }
+          }
+        ],
+        "neg_candidates": [
+          {
+            "tag": "button"
+          }
+        ],
+        "raw_html": "",
+        "cleaned_html": ""
+      },
+      {
+        "operation": "TYPE",
+        "value": "redacted",
+        "pos_candidates": [
+          {
+            "tag": "input",
+            "attributes": {
+              "type": "search",
+              "role": "searchbox"
+            }
+          }
+        ],
+        "neg_candidates": [],
+        "raw_html": "",
+        "cleaned_html": ""
+      },
+      {
+        "operation": "CLICK",
+        "value": null,
+        "pos_candidates": [
+          {
+            "tag": "button",
+            "attributes": {
+              "type": "submit"
+            }
+          }
+        ],
+        "neg_candidates": [],
+        "raw_html": "",
+        "cleaned_html": ""
+      }
+    ]
+  }
+]

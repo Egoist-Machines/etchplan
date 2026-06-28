@@ -1,0 +1,92 @@
+{
+  "baseline": {
+    "estimated_cost_usd": 2.351692,
+    "rounds": 57,
+    "solve_rate": 1.0,
+    "solved": 5
+  },
+  "compiled": {
+    "compile_cost_usd": 0.16969,
+    "replay": [
+      {
+        "failures": [],
+        "solved": true,
+        "status": "executed",
+        "task_id": "82e2fac_1"
+      },
+      {
+        "failures": [],
+        "solved": true,
+        "status": "executed",
+        "task_id": "82e2fac_2"
+      },
+      {
+        "failures": [],
+        "solved": true,
+        "status": "executed",
+        "task_id": "82e2fac_3"
+      },
+      {
+        "failures": [],
+        "solved": true,
+        "status": "executed",
+        "task_id": "692c77d_1"
+      },
+      {
+        "failures": [],
+        "solved": true,
+        "status": "executed",
+        "task_id": "692c77d_2"
+      }
+    ],
+    "replay_cost_usd": 0.0,
+    "replay_solved": 5,
+    "replay_solved_task_ids": [
+      "692c77d_1",
+      "692c77d_2",
+      "82e2fac_1",
+      "82e2fac_2",
+      "82e2fac_3"
+    ],
+    "trajectories_compiled": 5,
+    "valid_routines": 5,
+    "validation": [
+      {
+        "task_id": "82e2fac_1",
+        "valid": true,
+        "violations": []
+      },
+      {
+        "task_id": "82e2fac_2",
+        "valid": true,
+        "violations": []
+      },
+      {
+        "task_id": "82e2fac_3",
+        "valid": true,
+        "violations": []
+      },
+      {
+        "task_id": "692c77d_1",
+        "valid": true,
+        "violations": []
+      },
+      {
+        "task_id": "692c77d_2",
+        "valid": true,
+        "violations": []
+      }
+    ]
+  },
+  "max_rounds": 30,
+  "measurement_basis": {
+    "baseline": "measured: gpt-5.5 agent + native world.evaluate(); cost estimated from measured tokens",
+    "compile_cost": "one-time per task, amortized across reuses",
+    "compiled": "measured: distilled AST-validated routine replayed in a fresh world + native evaluator",
+    "replay_cost": "~0 LLM \u2014 routine is deterministic apis.* code with zero reasoning rounds"
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "schema_version": "aec.appworld_routine_run.v1",
+  "split": "train",
+  "tasks": 5
+}

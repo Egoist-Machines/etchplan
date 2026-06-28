@@ -1,0 +1,317 @@
+{
+  "baseline_sources": {
+    "estimated_cost_usd": 2.500908,
+    "of": 6,
+    "solved": 6
+  },
+  "compiled": {
+    "compile_cost_usd": 0.52427,
+    "cross_solved": 6,
+    "cross_targets": 6,
+    "determinism_consistent": 6,
+    "heldout_solved": 4,
+    "heldout_targets": 4,
+    "replay_cost_usd": 0.0,
+    "self_replay_solved": 6,
+    "valid_routines": 6
+  },
+  "coverage": {
+    "seed_rate": 1.0,
+    "templates": 6,
+    "valid_routine_rate": 1.0
+  },
+  "groups": 6,
+  "instance_relationship": "same instruction template; AppWorld difficulty variations of one task",
+  "latency_ms": {
+    "baseline_agent_avg": 180798.3,
+    "compiled_replay_avg": 289.6
+  },
+  "measurement_basis": {
+    "cost": "compile estimated from measured tokens; replay ~0 LLM; one baseline solve needed per template",
+    "cross_solves": "measured: routine compiled from source A replayed on a different same-template instance B + B's native evaluator",
+    "heldout": "measured: heldout_targets are siblings the repair loop NEVER saw -> heldout_solved/heldout_targets is held-out generalization (cross = the repair set = compile+repair-on-group). 0 heldout_targets => not measured this run (pass --holdout N).",
+    "latency": "measured wall-clock via libc CLOCK_MONOTONIC (replay) vs measured agent wall-clock (baseline)",
+    "safety_specificity": "measured: each routine replayed on one UNRELATED task; a false solve there would be a specificity failure"
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "pairs_compiled": 6,
+  "per_app": {
+    "phone": {
+      "cross_solved": 2,
+      "cross_total": 2
+    },
+    "spotify": {
+      "cross_solved": 4,
+      "cross_total": 4
+    }
+  },
+  "per_target": [
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "fac291d_1",
+      "status": "executed",
+      "target": "fac291d_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "fac291d_1",
+      "status": "executed",
+      "target": "fac291d_2"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "fac291d_1",
+      "status": "executed",
+      "target": "fac291d_2"
+    },
+    {
+      "repeat": 0,
+      "role": "heldout",
+      "solved": true,
+      "source": "fac291d_1",
+      "status": "executed",
+      "target": "fac291d_3"
+    },
+    {
+      "repeat": 1,
+      "role": "heldout",
+      "solved": true,
+      "source": "fac291d_1",
+      "status": "executed",
+      "target": "fac291d_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "fac291d_1",
+      "status": "executed",
+      "target": "d4e9306_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "d4e9306_1",
+      "status": "executed",
+      "target": "d4e9306_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "d4e9306_1",
+      "status": "executed",
+      "target": "d4e9306_2"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "d4e9306_1",
+      "status": "executed",
+      "target": "d4e9306_2"
+    },
+    {
+      "repeat": 0,
+      "role": "heldout",
+      "solved": true,
+      "source": "d4e9306_1",
+      "status": "executed",
+      "target": "d4e9306_3"
+    },
+    {
+      "repeat": 1,
+      "role": "heldout",
+      "solved": true,
+      "source": "d4e9306_1",
+      "status": "executed",
+      "target": "d4e9306_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "d4e9306_1",
+      "status": "executed",
+      "target": "37a8675_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "37a8675_1",
+      "status": "executed",
+      "target": "37a8675_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "37a8675_1",
+      "status": "executed",
+      "target": "37a8675_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "37a8675_1",
+      "status": "executed",
+      "target": "37a8675_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "37a8675_1",
+      "status": "executed",
+      "target": "57c3486_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "57c3486_1",
+      "status": "executed",
+      "target": "57c3486_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "57c3486_1",
+      "status": "executed",
+      "target": "57c3486_2"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "57c3486_1",
+      "status": "executed",
+      "target": "57c3486_2"
+    },
+    {
+      "repeat": 0,
+      "role": "heldout",
+      "solved": true,
+      "source": "57c3486_1",
+      "status": "executed",
+      "target": "57c3486_3"
+    },
+    {
+      "repeat": 1,
+      "role": "heldout",
+      "solved": true,
+      "source": "57c3486_1",
+      "status": "executed",
+      "target": "57c3486_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "57c3486_1",
+      "status": "executed",
+      "target": "6bdbc26_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "6bdbc26_1",
+      "status": "executed",
+      "target": "6bdbc26_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "6bdbc26_1",
+      "status": "executed",
+      "target": "6bdbc26_2"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "6bdbc26_1",
+      "status": "executed",
+      "target": "6bdbc26_2"
+    },
+    {
+      "repeat": 0,
+      "role": "heldout",
+      "solved": true,
+      "source": "6bdbc26_1",
+      "status": "executed",
+      "target": "6bdbc26_3"
+    },
+    {
+      "repeat": 1,
+      "role": "heldout",
+      "solved": true,
+      "source": "6bdbc26_1",
+      "status": "executed",
+      "target": "6bdbc26_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "6bdbc26_1",
+      "status": "executed",
+      "target": "4fab96f_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "4fab96f_1",
+      "status": "executed",
+      "target": "4fab96f_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "4fab96f_1",
+      "status": "executed",
+      "target": "4fab96f_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "4fab96f_1",
+      "status": "executed",
+      "target": "4fab96f_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "4fab96f_1",
+      "status": "executed",
+      "target": "fac291d_1"
+    }
+  ],
+  "repeats_per_cross_target": 2,
+  "safety": {
+    "mismatch_false_solves": 0,
+    "mismatch_replays": 6
+  },
+  "schema_version": "aec.appworld_cross_instance.v2",
+  "self_repair": {
+    "attempted": 0,
+    "improved": 0
+  },
+  "split": "dev"
+}

@@ -1,0 +1,176 @@
+{
+  "apiVersion": "etchplan/v1alpha1",
+  "budget": {
+    "max_cost_usd": 0.0,
+    "max_latency_ms": 60000,
+    "max_tool_calls": 2
+  },
+  "fallbacks": {
+    "fallback_original_agent": {
+      "agent": "desktop_operator",
+      "reason": "{{ runtime.last_guard_failure }}",
+      "type": "agent.invoke"
+    }
+  },
+  "inputs": {
+    "schema": {
+      "properties": {},
+      "type": "object"
+    }
+  },
+  "kind": "ExecutionPlan",
+  "metadata": {
+    "approval_status": "draft",
+    "baseline_cost_usd": null,
+    "baseline_latency_ms": null,
+    "baseline_provenance": "unknown",
+    "created_at": "2026-06-26T01:10:58.613717+00:00",
+    "description": "Desktop replay routine 'notes_create' (5 actions).\n\ntell application \"Notes\" to activate\ntell application \"System Events\" to tell process \"Notes\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Note\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Groceries\"\ntell application \"System Events\" to keystroke \"\n\"\ntell application \"System Events\" to keystroke \"milk, eggs, bread\"",
+    "name": "desktop_notes_create",
+    "owner": "desktop_automation",
+    "plan_id": "plan_desktop_notes_create",
+    "plan_version_id": "planver_813c536023dea373",
+    "source_patterns": []
+  },
+  "nodes": [
+    {
+      "args": {},
+      "body": [],
+      "function": null,
+      "guards": [],
+      "id": "mutation_gate",
+      "input": {
+        "actions": [
+          {
+            "app": "Notes",
+            "args": {},
+            "op": "open_app"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "path": [
+                "File",
+                "New Note"
+              ]
+            },
+            "op": "select_menu"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "keys": "Groceries"
+            },
+            "op": "keystroke"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "keys": "\n"
+            },
+            "op": "keystroke"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "keys": "milk, eggs, bread"
+            },
+            "op": "keystroke"
+          }
+        ]
+      },
+      "mode": null,
+      "mutability": null,
+      "on_fail": "fallback_original_agent",
+      "output": {},
+      "policy": "desktop_mutation_policy",
+      "template": null,
+      "tool": null,
+      "type": "policy.check"
+    },
+    {
+      "args": {
+        "actions": [
+          {
+            "app": "Notes",
+            "args": {},
+            "op": "open_app"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "path": [
+                "File",
+                "New Note"
+              ]
+            },
+            "op": "select_menu"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "keys": "Groceries"
+            },
+            "op": "keystroke"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "keys": "\n"
+            },
+            "op": "keystroke"
+          },
+          {
+            "app": "Notes",
+            "args": {
+              "keys": "milk, eggs, bread"
+            },
+            "op": "keystroke"
+          }
+        ],
+        "idempotency_key": "desktop:notes_create:desk_23ceeeb2537d6493"
+      },
+      "body": [],
+      "function": null,
+      "guards": [
+        {
+          "assert": "result.status != 'rejected'",
+          "on_fail": "fallback_original_agent",
+          "reason": "desktop_safety_rejected"
+        }
+      ],
+      "id": "execute",
+      "input": {},
+      "mode": null,
+      "mutability": "external_side_effect",
+      "on_fail": null,
+      "output": {
+        "var": "result"
+      },
+      "policy": null,
+      "template": null,
+      "tool": "desktop.execute",
+      "type": "tool.call"
+    }
+  ],
+  "outputs": {
+    "response": "desktop routine {{ vars.result.status }}",
+    "structured": {
+      "executed": "{{ vars.result.executed }}",
+      "status": "{{ vars.result.status }}"
+    }
+  },
+  "runtime_policies": {
+    "allow_live_writes": true,
+    "canary_percentage": 5,
+    "max_fallback_rate": 0.15,
+    "require_idempotency_for_mutations": true,
+    "write_mode": "guarded"
+  },
+  "selector": {
+    "confidence_threshold": 0.0,
+    "input_predicates": [],
+    "workflow": "desktop_notes_create"
+  },
+  "state_requirements": {}
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "trace_id": "workarena_browser_001",
+    "workflow_hint": "browser_task",
+    "started_at": "2026-06-05T13:20:00Z",
+    "ended_at": "2026-06-05T13:20:06Z",
+    "outcome": {"label": "resolved", "score": 1.0, "human_escalated": false},
+    "steps": [
+      {"kind": "browser_observation", "name": "page_loaded", "input": {"url": "https://example.invalid/orders/ord_wa_1"}, "output": {"title": "Order"}, "cost": {"latency_ms": 450}},
+      {"kind": "browser_action", "name": "click_refund_button", "input": {"selector": "#refund", "order_id": "ord_wa_1"}, "output": {"clicked": true}, "cost": {"latency_ms": 320}, "tool": {"name": "browser.click", "namespace": "browser", "mutability": "external_side_effect", "idempotency_supported": true}},
+      {"kind": "browser_observation", "name": "refund_confirmation", "input": {"order_id": "ord_wa_1"}, "output": {"status": "created", "refund_id": "rf_wa_1"}, "cost": {"latency_ms": 500}}
+    ]
+  }
+]

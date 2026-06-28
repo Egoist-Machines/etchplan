@@ -1,0 +1,192 @@
+{
+  "dataset": "hf:nebius/SWE-agent-trajectories",
+  "rows_fetched": 150,
+  "traces": 150,
+  "total_tool_events": 4092,
+  "distinct_tools": 30,
+  "top_tools": [
+    [
+      "edit",
+      937
+    ],
+    [
+      "open",
+      613
+    ],
+    [
+      "python",
+      481
+    ],
+    [
+      "search_dir",
+      455
+    ],
+    [
+      "ls",
+      380
+    ],
+    [
+      "search_file",
+      174
+    ],
+    [
+      "find.",
+      166
+    ],
+    [
+      "goto",
+      160
+    ],
+    [
+      "create",
+      124
+    ],
+    [
+      "submit",
+      103
+    ],
+    [
+      "scroll_down",
+      90
+    ],
+    [
+      "find_file",
+      89
+    ]
+  ],
+  "mutability_distribution": {
+    "external_side_effect": 1870,
+    "read_only": 1161,
+    "reversible_write": 1061
+  },
+  "min_support": 15,
+  "patterns_found": 130,
+  "top_workflow_skeletons": [
+    {
+      "support": 15,
+      "length": 7,
+      "skeleton": [
+        "python",
+        "edit",
+        "edit",
+        "edit",
+        "python",
+        "edit",
+        "edit"
+      ]
+    },
+    {
+      "support": 15,
+      "length": 7,
+      "skeleton": [
+        "create",
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "python"
+      ]
+    },
+    {
+      "support": 16,
+      "length": 6,
+      "skeleton": [
+        "python",
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "edit"
+      ]
+    },
+    {
+      "support": 15,
+      "length": 7,
+      "skeleton": [
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "edit"
+      ]
+    },
+    {
+      "support": 15,
+      "length": 7,
+      "skeleton": [
+        "create",
+        "edit",
+        "edit",
+        "edit",
+        "python",
+        "edit",
+        "python"
+      ]
+    },
+    {
+      "support": 15,
+      "length": 7,
+      "skeleton": [
+        "edit",
+        "edit",
+        "edit",
+        "python",
+        "edit",
+        "python",
+        "edit"
+      ]
+    },
+    {
+      "support": 15,
+      "length": 7,
+      "skeleton": [
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "edit",
+        "python"
+      ]
+    },
+    {
+      "support": 16,
+      "length": 6,
+      "skeleton": [
+        "python",
+        "edit",
+        "edit",
+        "python",
+        "edit",
+        "python"
+      ]
+    },
+    {
+      "support": 16,
+      "length": 7,
+      "skeleton": [
+        "edit",
+        "edit",
+        "edit",
+        "python",
+        "edit",
+        "edit",
+        "python"
+      ]
+    },
+    {
+      "support": 20,
+      "length": 4,
+      "skeleton": [
+        "create",
+        "edit",
+        "python",
+        "ls"
+      ]
+    }
+  ],
+  "note": "tool-name skeletons only; args/outputs/issue text dropped + redacted. exit_status is not a solve oracle."
+}

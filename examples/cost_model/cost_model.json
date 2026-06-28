@@ -1,0 +1,152 @@
+{
+  "provenance": "solves measured (AppWorld native evaluator); USD estimated from measured tokens at published gpt-5.5 prices",
+  "assumptions": {
+    "agent_usd_per_solve": 0.47,
+    "compile_usd_per_template": 0.034,
+    "replay_usd": 0.0,
+    "note": "agent rate from same-task baseline 5/5 @ $2.35; cross-instance sources ran pricier (~$0.68/solve); compile is one-time per template; replay makes zero reasoning calls"
+  },
+  "break_even_reuses": 1.072,
+  "curve": [
+    {
+      "k": 1,
+      "all_agent_usd": 0.47,
+      "etchplan_usd": 0.504,
+      "savings_usd": -0.034,
+      "speedup_x": 0.93
+    },
+    {
+      "k": 2,
+      "all_agent_usd": 0.94,
+      "etchplan_usd": 0.504,
+      "savings_usd": 0.436,
+      "speedup_x": 1.87
+    },
+    {
+      "k": 3,
+      "all_agent_usd": 1.41,
+      "etchplan_usd": 0.504,
+      "savings_usd": 0.906,
+      "speedup_x": 2.8
+    },
+    {
+      "k": 4,
+      "all_agent_usd": 1.88,
+      "etchplan_usd": 0.504,
+      "savings_usd": 1.376,
+      "speedup_x": 3.73
+    },
+    {
+      "k": 5,
+      "all_agent_usd": 2.35,
+      "etchplan_usd": 0.504,
+      "savings_usd": 1.846,
+      "speedup_x": 4.66
+    },
+    {
+      "k": 6,
+      "all_agent_usd": 2.82,
+      "etchplan_usd": 0.504,
+      "savings_usd": 2.316,
+      "speedup_x": 5.6
+    },
+    {
+      "k": 7,
+      "all_agent_usd": 3.29,
+      "etchplan_usd": 0.504,
+      "savings_usd": 2.786,
+      "speedup_x": 6.53
+    },
+    {
+      "k": 8,
+      "all_agent_usd": 3.76,
+      "etchplan_usd": 0.504,
+      "savings_usd": 3.256,
+      "speedup_x": 7.46
+    },
+    {
+      "k": 9,
+      "all_agent_usd": 4.23,
+      "etchplan_usd": 0.504,
+      "savings_usd": 3.726,
+      "speedup_x": 8.39
+    },
+    {
+      "k": 10,
+      "all_agent_usd": 4.7,
+      "etchplan_usd": 0.504,
+      "savings_usd": 4.196,
+      "speedup_x": 9.33
+    },
+    {
+      "k": 11,
+      "all_agent_usd": 5.17,
+      "etchplan_usd": 0.504,
+      "savings_usd": 4.666,
+      "speedup_x": 10.26
+    },
+    {
+      "k": 12,
+      "all_agent_usd": 5.64,
+      "etchplan_usd": 0.504,
+      "savings_usd": 5.136,
+      "speedup_x": 11.19
+    },
+    {
+      "k": 13,
+      "all_agent_usd": 6.11,
+      "etchplan_usd": 0.504,
+      "savings_usd": 5.606,
+      "speedup_x": 12.12
+    },
+    {
+      "k": 14,
+      "all_agent_usd": 6.58,
+      "etchplan_usd": 0.504,
+      "savings_usd": 6.076,
+      "speedup_x": 13.06
+    },
+    {
+      "k": 15,
+      "all_agent_usd": 7.05,
+      "etchplan_usd": 0.504,
+      "savings_usd": 6.546,
+      "speedup_x": 13.99
+    },
+    {
+      "k": 16,
+      "all_agent_usd": 7.52,
+      "etchplan_usd": 0.504,
+      "savings_usd": 7.016,
+      "speedup_x": 14.92
+    },
+    {
+      "k": 17,
+      "all_agent_usd": 7.99,
+      "etchplan_usd": 0.504,
+      "savings_usd": 7.486,
+      "speedup_x": 15.85
+    },
+    {
+      "k": 18,
+      "all_agent_usd": 8.46,
+      "etchplan_usd": 0.504,
+      "savings_usd": 7.956,
+      "speedup_x": 16.79
+    },
+    {
+      "k": 19,
+      "all_agent_usd": 8.93,
+      "etchplan_usd": 0.504,
+      "savings_usd": 8.426,
+      "speedup_x": 17.72
+    },
+    {
+      "k": 20,
+      "all_agent_usd": 9.4,
+      "etchplan_usd": 0.504,
+      "savings_usd": 8.896,
+      "speedup_x": 18.65
+    }
+  ]
+}

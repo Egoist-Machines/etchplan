@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="720" height="420" fill="#ffffff"/>
+<text x="70" y="20" font-size="15" font-weight="700" fill="#111">Etchplan: cost to solve a recurring task K times</text>
+<line x1="70" y1="30" x2="70" y2="360" stroke="#888" stroke-width="1"/>
+<line x1="70" y1="360" x2="540" y2="360" stroke="#888" stroke-width="1"/>
+<line x1="70" y1="360.0" x2="540" y2="360.0" stroke="#eee" stroke-width="1"/>
+<text x="62" y="364.0" font-size="11" text-anchor="end" fill="#555">$0</text>
+<line x1="70" y1="294.0" x2="540" y2="294.0" stroke="#eee" stroke-width="1"/>
+<text x="62" y="298.0" font-size="11" text-anchor="end" fill="#555">$2</text>
+<line x1="70" y1="228.0" x2="540" y2="228.0" stroke="#eee" stroke-width="1"/>
+<text x="62" y="232.0" font-size="11" text-anchor="end" fill="#555">$4</text>
+<line x1="70" y1="162.0" x2="540" y2="162.0" stroke="#eee" stroke-width="1"/>
+<text x="62" y="166.0" font-size="11" text-anchor="end" fill="#555">$6</text>
+<line x1="70" y1="96.0" x2="540" y2="96.0" stroke="#eee" stroke-width="1"/>
+<text x="62" y="100.0" font-size="11" text-anchor="end" fill="#555">$8</text>
+<line x1="70" y1="30.0" x2="540" y2="30.0" stroke="#eee" stroke-width="1"/>
+<text x="62" y="34.0" font-size="11" text-anchor="end" fill="#555">$10</text>
+<text x="70.0" y="378.0" font-size="11" text-anchor="middle" fill="#555">1</text>
+<text x="168.9" y="378.0" font-size="11" text-anchor="middle" fill="#555">5</text>
+<text x="292.6" y="378.0" font-size="11" text-anchor="middle" fill="#555">10</text>
+<text x="416.3" y="378.0" font-size="11" text-anchor="middle" fill="#555">15</text>
+<text x="540.0" y="378.0" font-size="11" text-anchor="middle" fill="#555">20</text>
+<text x="305" y="398" font-size="12" text-anchor="middle" fill="#333">times the task recurs (K)</text>
+<polyline points="70.0,344.5 94.7,329.0 119.5,313.5 144.2,298.0 168.9,282.4 193.7,266.9 218.4,251.4 243.2,235.9 267.9,220.4 292.6,204.9 317.4,189.4 342.1,173.9 366.8,158.4 391.6,142.9 416.3,127.4 441.1,111.8 465.8,96.3 490.5,80.8 515.3,65.3 540.0,49.8" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<polyline points="70.0,343.4 94.7,343.4 119.5,343.4 144.2,343.4 168.9,343.4 193.7,343.4 218.4,343.4 243.2,343.4 267.9,343.4 292.6,343.4 317.4,343.4 342.1,343.4 366.8,343.4 391.6,343.4 416.3,343.4 441.1,343.4 465.8,343.4 490.5,343.4 515.3,343.4 540.0,343.4" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+<circle cx="71.8" cy="343.4" r="4" fill="#111"/>
+<text x="81.8" y="337.4" font-size="11" font-weight="600" fill="#111">break-even ≈ 1.07 reuses</text>
+<rect x="340" y="36" width="190" height="56" fill="#fff" stroke="#ddd"/>
+<line x1="350" y1="54" x2="372" y2="54" stroke="#d1495b" stroke-width="2.5"/>
+<text x="378" y="58" font-size="12" fill="#333">run the agent every time</text>
+<line x1="350" y1="76" x2="372" y2="76" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="378" y="80" font-size="12" fill="#333">Etchplan (compile once, $0 replay)</text>
+<text x="70" y="398" font-size="10" fill="#999">measured anchors: agent $0.47/solve, compile $0.034/template, replay $0</text>
+</svg>

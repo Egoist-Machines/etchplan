@@ -1,0 +1,13 @@
+{
+  "name": "etchplan",
+  "version": "0.0.1",
+  "description": "Etchplan — compile agent workflows into efficient, safe, auditable execution plans. (Name reservation; full release coming soon.)",
+  "license": "Apache-2.0",
+  "author": "Egoist Machines, Inc.",
+  "homepage": "https://github.com/Egoist-Machines/etchplan",
+  "repository": { "type": "git", "url": "git+https://github.com/Egoist-Machines/etchplan.git" },
+  "keywords": ["ai-agents", "llm", "compiler", "tool-use", "agent-traces", "opencode"],
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "publishConfig": { "access": "public" }
+}

@@ -1,0 +1,11 @@
+{
+  "interpretation": "splits are template-disjoint at this sample -> within-split difficulty variations are the same-template substrate",
+  "schema_version": "aec.appworld_template_overlap.v1",
+  "shared_examples": [],
+  "shared_templates": 0,
+  "size_each": 40,
+  "split_a": "train",
+  "split_b": "dev",
+  "templates_a": 38,
+  "templates_b": 33
+}

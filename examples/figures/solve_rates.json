@@ -1,0 +1,72 @@
+{
+  "provenance": "solves measured by each benchmark's native evaluator; replay $0",
+  "rows": [
+    {
+      "label": "AppWorld \u2014 held-out",
+      "sub": "dev \u00b7 gpt-5.5",
+      "metric": "heldout",
+      "solved": 4,
+      "total": 4,
+      "pct": 100.0,
+      "sources": [
+        "appworld_cross_instance_heldout.json"
+      ]
+    },
+    {
+      "label": "AppWorld \u2014 cross-instance, multi-app",
+      "sub": "dev \u00b7 gpt-5.5",
+      "metric": "cross",
+      "solved": 10,
+      "total": 10,
+      "pct": 100.0,
+      "sources": [
+        "appworld_cross_instance_multiapp_10of10_dev.json"
+      ]
+    },
+    {
+      "label": "AppWorld \u2014 cross-instance, scaled",
+      "sub": "train n=120 \u00b7 gpt-5.5",
+      "metric": "cross",
+      "solved": 7,
+      "total": 9,
+      "pct": 77.8,
+      "sources": [
+        "appworld_cross_instance_scaled_n120.json"
+      ]
+    },
+    {
+      "label": "AppWorld \u2014 cross-instance, 2nd model",
+      "sub": "train \u00b7 gpt-5.4",
+      "metric": "cross",
+      "solved": 6,
+      "total": 8,
+      "pct": 75.0,
+      "sources": [
+        "appworld_cross_instance_breadth_gpt54.json"
+      ]
+    },
+    {
+      "label": "WebArena \u2014 reddit, held-out",
+      "sub": "gpt-5.5",
+      "metric": "heldout",
+      "solved": 2,
+      "total": 2,
+      "pct": 100.0,
+      "sources": [
+        "webarena_cross_instance_reddit_t27_heldout.json"
+      ]
+    },
+    {
+      "label": "WebArena \u2014 shopping/Magento, held-out",
+      "sub": "gpt-5.5",
+      "metric": "heldout",
+      "solved": 4,
+      "total": 4,
+      "pct": 100.0,
+      "sources": [
+        "webarena_cross_instance_shopping_t334_heldout.json",
+        "webarena_cross_instance_shopping_t226_heldout.json"
+      ]
+    }
+  ]
+}

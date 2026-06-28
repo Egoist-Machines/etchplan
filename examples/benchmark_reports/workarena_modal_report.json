@@ -1,0 +1,38 @@
+{
+  "artifacts": {
+    "modal_volume": "agent-efficiency-compiler-benchmark-results",
+    "modal_volume_source_path": "/outputs/workarena_20260606T090628Z.json",
+    "normalized_trace_sample_path": "workarena_modal_sample.jsonl",
+    "report_path": "examples/benchmark_reports/workarena_modal_report.json"
+  },
+  "benchmark": "workarena",
+  "created_at": "2026-06-06T09:06:29.979079+00:00",
+  "dataset_source": {
+    "commit": null,
+    "family": "WorkArena/BrowserGym browser tasks",
+    "name": "browsergym-workarena",
+    "url": "https://github.com/ServiceNow/WorkArena",
+    "version": "0.5.3"
+  },
+  "failure_count": 0,
+  "fallback_compile_safety_notes": [
+    "loaded WorkArena task ids from the BrowserGym/Gymnasium registry"
+  ],
+  "latency_ms": 3607.03,
+  "metrics": {
+    "cost_usd": 0.0,
+    "latency_ms": 3810,
+    "llm_calls": 0,
+    "tool_calls": 3
+  },
+  "records_processed": 3,
+  "records_requested": 3,
+  "redaction": {
+    "payloads_redacted": true,
+    "raw_payloads_committed": false,
+    "slotting_status": "normalized_by_aec_ingest"
+  },
+  "schema_version": "aec.benchmark_report.v1",
+  "success_count": 3,
+  "traces_normalized": 3
+}

@@ -1,0 +1,69 @@
+{
+  "baseline_sources": {
+    "estimated_cost_usd": 2.030758,
+    "of": 5,
+    "solved": 3
+  },
+  "compiled": {
+    "compile_cost_usd": 0.101225,
+    "cross_replay_solved": 3,
+    "cross_replay_total": 3,
+    "per_target": [
+      {
+        "role": "self",
+        "solved": true,
+        "source": "287e338_1",
+        "status": "executed",
+        "target": "287e338_1"
+      },
+      {
+        "role": "cross",
+        "solved": true,
+        "source": "287e338_1",
+        "status": "executed",
+        "target": "287e338_3"
+      },
+      {
+        "role": "self",
+        "solved": true,
+        "source": "27e1026_1",
+        "status": "executed",
+        "target": "27e1026_1"
+      },
+      {
+        "role": "cross",
+        "solved": true,
+        "source": "27e1026_1",
+        "status": "executed",
+        "target": "27e1026_3"
+      },
+      {
+        "role": "self",
+        "solved": true,
+        "source": "229360a_1",
+        "status": "executed",
+        "target": "229360a_1"
+      },
+      {
+        "role": "cross",
+        "solved": true,
+        "source": "229360a_1",
+        "status": "executed",
+        "target": "229360a_3"
+      }
+    ],
+    "replay_cost_usd": 0.0,
+    "self_replay_solved": 3,
+    "valid_routines": 3
+  },
+  "groups": 5,
+  "instance_relationship": "same instruction template; AppWorld difficulty variations of one task",
+  "measurement_basis": {
+    "cost": "compile estimated from measured tokens; replay ~0 LLM; one baseline solve needed per template",
+    "cross_solves": "measured: routine compiled from source A replayed on a different same-template instance B + B's native evaluator"
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "pairs_compiled": 3,
+  "schema_version": "aec.appworld_cross_instance.v1",
+  "split": "train"
+}

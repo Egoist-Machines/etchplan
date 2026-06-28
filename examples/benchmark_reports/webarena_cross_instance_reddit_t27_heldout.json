@@ -1,0 +1,117 @@
+{
+  "agent_usage": {
+    "completion_tokens": 7147,
+    "prompt_tokens": 482
+  },
+  "compile_cost_usd_estimated": 0.452345,
+  "cross_solved": 0,
+  "cross_targets": 2,
+  "determinism_consistent": 2,
+  "distill_usage": {
+    "cached_tokens": 0,
+    "completion_tokens": 7599,
+    "prompt_tokens": 1345
+  },
+  "heldout_solved": 2,
+  "heldout_targets": 2,
+  "measurement_basis": {
+    "cost": "compile (distill+repair) estimated from measured tokens at published prices; replay LLM-free ($0); source baseline-solve cost is in agent_usage",
+    "cross_framing": "cross = the REPAIR set (the repair loop used self+these targets as signal) -- compile + repair-on-group, NOT held-out",
+    "cross_solves": "measured: routine compiled from the source instance, replayed on a DIFFERENT same-template instance and scored by the native webarena-verified evaluator",
+    "determinism": "measured only when repeats>1; determinism_consistent is null at repeats=1 (single run per target, vacuously consistent)",
+    "heldout_framing": "heldout = sibling instances the repair loop NEVER saw; heldout_solved/heldout_targets is the defensible held-out generalization number (0 heldout targets => not measured this run)"
+  },
+  "mismatch_false_solve": 0,
+  "model": "gpt-5.5-2026-04-23",
+  "per_target": [
+    {
+      "repeat": 0,
+      "role": "self",
+      "score": 1.0,
+      "solved": true,
+      "task_id": 27
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "score": null,
+      "solved": false,
+      "task_id": 28
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "score": null,
+      "solved": false,
+      "task_id": 29
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "score": null,
+      "solved": false,
+      "task_id": 28
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "score": null,
+      "solved": false,
+      "task_id": 29
+    },
+    {
+      "repeat": 0,
+      "role": "heldout",
+      "score": 1.0,
+      "solved": true,
+      "task_id": 30
+    },
+    {
+      "repeat": 1,
+      "role": "heldout",
+      "score": 1.0,
+      "solved": true,
+      "task_id": 30
+    },
+    {
+      "repeat": 0,
+      "role": "heldout",
+      "score": 1.0,
+      "solved": true,
+      "task_id": 31
+    },
+    {
+      "repeat": 1,
+      "role": "heldout",
+      "score": 1.0,
+      "solved": true,
+      "task_id": 31
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "score": 0.0,
+      "solved": false,
+      "task_id": 719
+    }
+  ],
+  "repair_rounds_used": 0,
+  "repair_usage": {
+    "cached_tokens": 0,
+    "completion_tokens": 6690,
+    "prompt_tokens": 3390
+  },
+  "repeats_per_cross_target": 2,
+  "replay_cost_usd": 0.0,
+  "routine_chars": 8202,
+  "routine_self_replays": true,
+  "routine_valid": true,
+  "schema_version": "aec.webarena_cross_instance.v1",
+  "self_replay_solved": 1,
+  "site": "reddit",
+  "source_attempts_used": 1,
+  "source_solved": true,
+  "source_steps": 1,
+  "source_task": 27,
+  "violations": []
+}

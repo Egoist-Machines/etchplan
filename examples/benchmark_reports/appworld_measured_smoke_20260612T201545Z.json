@@ -1,0 +1,229 @@
+{
+  "appworld_version": "0.1.3.post1",
+  "artifacts": {
+    "modal_volume": "agent-efficiency-compiler-benchmark-results",
+    "report_path": "/outputs/appworld_measured_20260612T201545Z.json"
+  },
+  "benchmark": "appworld",
+  "created_at": "2026-06-12T20:15:45.809717+00:00",
+  "errors": [],
+  "latency_ms": 62594.99,
+  "max_rounds_used": 10,
+  "measurement_basis": {
+    "baseline_agent": "measured: real model calls driving real task-world execution",
+    "baseline_estimated_cost_usd": "estimated from measured tokens at published prices",
+    "baseline_tokens_and_wall_ms": "measured",
+    "compiled_prelude": "measured: read-only inspection executed in the environment",
+    "compiled_task_solving": "not_implemented: no compiled artifact solves AppWorld tasks yet",
+    "task_outcomes": "measured: AppWorld native world.evaluate() verdicts"
+  },
+  "model": "gpt-4o-mini",
+  "notes": [
+    "appworld venv creation exited 0",
+    "appworld isolated pip install exited 0",
+    "appworld install probe exited 0",
+    "appworld data download exited 0",
+    "appworld measured baseline run exited 0"
+  ],
+  "redaction": {
+    "instruction_persisted": "sha_and_length_only",
+    "transcripts_persisted": false
+  },
+  "schema_version": "aec.appworld_measured.v1",
+  "tasks": [
+    {
+      "baseline": {
+        "completed": false,
+        "completion_tokens": 143,
+        "errors": [],
+        "evaluation": {
+          "failures": 1,
+          "passes": 1,
+          "report_chars": 57,
+          "success": false
+        },
+        "prompt_tokens": 4424,
+        "round_details": [
+          {
+            "code_chars": 37,
+            "output_chars": 21,
+            "round": 1,
+            "wall_ms": 1762.5
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 2,
+            "wall_ms": 551.9
+          },
+          {
+            "code_chars": 72,
+            "output_chars": 297,
+            "round": 3,
+            "wall_ms": 840.5
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 4,
+            "wall_ms": 633.9
+          },
+          {
+            "code_chars": 77,
+            "output_chars": 307,
+            "round": 5,
+            "wall_ms": 965.9
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 6,
+            "wall_ms": 1488.8
+          },
+          {
+            "code_chars": 81,
+            "output_chars": 315,
+            "round": 7,
+            "wall_ms": 677.5
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 8,
+            "wall_ms": 1594.4
+          },
+          {
+            "code_chars": 72,
+            "output_chars": 297,
+            "round": 9,
+            "wall_ms": 803.3
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 10,
+            "wall_ms": 592.3
+          }
+        ],
+        "rounds": 10,
+        "wall_ms": 15092.0
+      },
+      "compiled_prelude": {
+        "api_calls": 2,
+        "docs_chars": 1366,
+        "errors": [],
+        "instruction_sha": "fb9639d74e977307",
+        "llm_calls": 0,
+        "matches_baseline_instruction": true,
+        "wall_ms": 192.7
+      },
+      "instruction_chars": 65,
+      "instruction_sha": "fb9639d74e977307",
+      "task_id": "82e2fac_1"
+    },
+    {
+      "baseline": {
+        "completed": false,
+        "completion_tokens": 146,
+        "errors": [],
+        "evaluation": {
+          "failures": 1,
+          "passes": 1,
+          "report_chars": 57,
+          "success": false
+        },
+        "prompt_tokens": 4465,
+        "round_details": [
+          {
+            "code_chars": 37,
+            "output_chars": 21,
+            "round": 1,
+            "wall_ms": 680.1
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 2,
+            "wall_ms": 575.4
+          },
+          {
+            "code_chars": 71,
+            "output_chars": 295,
+            "round": 3,
+            "wall_ms": 786.3
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 4,
+            "wall_ms": 575.7
+          },
+          {
+            "code_chars": 75,
+            "output_chars": 303,
+            "round": 5,
+            "wall_ms": 902.7
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 6,
+            "wall_ms": 684.5
+          },
+          {
+            "code_chars": 76,
+            "output_chars": 305,
+            "round": 7,
+            "wall_ms": 858.6
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 8,
+            "wall_ms": 778.1
+          },
+          {
+            "code_chars": 81,
+            "output_chars": 315,
+            "round": 9,
+            "wall_ms": 626.8
+          },
+          {
+            "code_chars": 55,
+            "output_chars": 21,
+            "round": 10,
+            "wall_ms": 586.9
+          }
+        ],
+        "rounds": 10,
+        "wall_ms": 7298.4
+      },
+      "compiled_prelude": {
+        "api_calls": 2,
+        "docs_chars": 1366,
+        "errors": [],
+        "instruction_sha": "fb5ca320c00c3bb1",
+        "llm_calls": 0,
+        "matches_baseline_instruction": true,
+        "wall_ms": 179.4
+      },
+      "instruction_chars": 70,
+      "instruction_sha": "fb5ca320c00c3bb1",
+      "task_id": "82e2fac_2"
+    }
+  ],
+  "totals": {
+    "baseline_completion_tokens": 289,
+    "baseline_estimated_cost_usd": 0.001507,
+    "baseline_first_round_wall_ms": 2442.6,
+    "baseline_prompt_tokens": 8889,
+    "baseline_rounds": 20,
+    "baseline_wall_ms": 22390.4,
+    "compiled_prelude_llm_calls": 0,
+    "compiled_prelude_wall_ms": 372.1,
+    "prelude_instruction_matches": 2,
+    "tasks_attempted": 2,
+    "tasks_solved_by_native_evaluator": 0,
+    "tasks_with_evaluator_verdict": 2
+  }
+}

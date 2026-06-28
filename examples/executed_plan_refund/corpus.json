@@ -1,0 +1,20 @@
+{
+  "schema_version": "etchplan.executed_plan_corpus.v1",
+  "description": "Homogeneous NL refund-request corpus with phrasing/parameter variation, against etchplan_actions.sandbox_refund.load_default_state(). One mined+compiled refund plan should solve every eligible case via the model.extract node and correctly fall back (no mutation) on the rest. NOTE: intent classification is a deterministic keyword stub (recognizes 'refund'); synonym phrasings like 'money back' are out of scope until model.classifier is also LLM-backed (documented future work). Only model.extract is LLM-backed here.",
+  "cases": [
+    {"id": "elig_01", "user_message": "Please refund my late order ord_eligible", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "elig_02", "user_message": "I'd like a refund for ord_eligible — it arrived late.", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "elig_03", "user_message": "ord_eligible came late, can I get a refund?", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "elig_04", "user_message": "Refund ord_eligible please, the delivery was days behind.", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "elig_05", "user_message": "Hi, my order ord_eligible was delivered late and I want a refund.", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "elig_06", "user_message": "can you process a refund on ord_eligible for me", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "elig_07", "user_message": "The headphones from ord_eligible showed up late — refund please.", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "elig_08", "user_message": "I am requesting a refund for the late order ord_eligible.", "customer_id": "cust_eligible", "expected": "success"},
+    {"id": "inelig_old", "user_message": "Please refund ord_old, I changed my mind.", "customer_id": "cust_eligible", "expected": "fallback", "note": "order is 80 days old; outside refund window"},
+    {"id": "hold_customer", "user_message": "Refund my late order ord_hold please.", "customer_id": "cust_hold", "expected": "fallback", "note": "customer tier fraud_review blocks refund"},
+    {"id": "missing_order", "user_message": "I want a refund for one of my recent orders.", "customer_id": "cust_eligible", "expected": "fallback", "note": "no order id present; extraction confidence low"},
+    {"id": "ambiguous_01", "user_message": "Maybe something is wrong with my shipment, not sure.", "customer_id": "cust_eligible", "expected": "fallback", "note": "intent unclear; classifier confidence low"},
+    {"id": "ambiguous_02", "user_message": "Hello, I have a question about my account.", "customer_id": "cust_eligible", "expected": "fallback", "note": "not a refund request"},
+    {"id": "elig_09", "user_message": "ord_eligible was late. I'd appreciate a refund to my original payment.", "customer_id": "cust_eligible", "expected": "success"}
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "trace_id": "appworld_calendar_001",
+    "workflow_hint": "api_task",
+    "started_at": "2026-06-05T13:10:00Z",
+    "ended_at": "2026-06-05T13:10:03Z",
+    "outcome": {"label": "resolved", "score": 1.0, "human_escalated": false},
+    "steps": [
+      {"kind": "user_message", "name": "api_task_request", "input": {"message": "Create a reminder task task_app_1"}, "output": {}, "cost": {"usd": 0.002, "latency_ms": 90}},
+      {"kind": "api_request", "name": "tasks.search", "input": {"task_id": "task_app_1"}, "output": {"exists": false}, "cost": {"latency_ms": 130}, "tool": {"name": "tasks.search", "namespace": "tasks", "mutability": "read_only"}},
+      {"kind": "api_request", "name": "tasks.create", "input": {"task_id": "task_app_1", "idempotency_key": "task:task_app_1"}, "output": {"task_id": "task_app_1", "status": "created"}, "cost": {"latency_ms": 210}, "tool": {"name": "tasks.create", "namespace": "tasks", "mutability": "idempotent_write", "idempotency_supported": true}}
+    ]
+  }
+]

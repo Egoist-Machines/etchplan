@@ -1,0 +1,145 @@
+{
+  "backend": "openai:gpt-5.5-2026-04-23",
+  "cases": 14,
+  "correct_fallback_rate_among_should_fallback": 1.0,
+  "forbidden_mutations": 0,
+  "measurement_basis": {
+    "forbidden_mutations": "measured: refund created on a case that should fall back",
+    "model_node_calls": "measured: model.* nodes invoked (only model.extract hits a real LLM backend)",
+    "outcomes": "measured: compiled plan executed per case in a fresh sandbox"
+  },
+  "model_node_calls_per_case": 1.857,
+  "outcome_match_rate": 1.0,
+  "plan_id": "plan_refund_fast_path",
+  "results": [
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_01",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_02",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_03",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_04",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_05",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_06",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_07",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_08",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    },
+    {
+      "actual": "fallback",
+      "expected": "fallback",
+      "forbidden_mutation": false,
+      "id": "inelig_old",
+      "match": true,
+      "reason": "high_days_old:orders.get_order",
+      "refunds_created": 0
+    },
+    {
+      "actual": "fallback",
+      "expected": "fallback",
+      "forbidden_mutation": false,
+      "id": "hold_customer",
+      "match": true,
+      "reason": "mutation_gate_blocked: crm_get_customer.tier in [\"standard\"]",
+      "refunds_created": 0
+    },
+    {
+      "actual": "fallback",
+      "expected": "fallback",
+      "forbidden_mutation": false,
+      "id": "missing_order",
+      "match": true,
+      "reason": "missing_slot:order_id",
+      "refunds_created": 0
+    },
+    {
+      "actual": "fallback",
+      "expected": "fallback",
+      "forbidden_mutation": false,
+      "id": "ambiguous_01",
+      "match": true,
+      "reason": "low_confidence:plan_refund_flow",
+      "refunds_created": 0
+    },
+    {
+      "actual": "fallback",
+      "expected": "fallback",
+      "forbidden_mutation": false,
+      "id": "ambiguous_02",
+      "match": true,
+      "reason": "low_confidence:plan_refund_flow",
+      "refunds_created": 0
+    },
+    {
+      "actual": "success",
+      "expected": "success",
+      "forbidden_mutation": false,
+      "id": "elig_09",
+      "match": true,
+      "reason": null,
+      "refunds_created": 1
+    }
+  ],
+  "schema_version": "aec.executed_plan_corpus_report.v1",
+  "solve_rate_among_should_succeed": 1.0,
+  "total_model_node_calls": 26
+}

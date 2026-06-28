@@ -1,0 +1,314 @@
+{
+  "baseline_sources": {
+    "estimated_cost_usd": 4.550196,
+    "of": 8,
+    "solved": 7
+  },
+  "compiled": {
+    "compile_cost_usd": 0.315915,
+    "cross_solved": 7,
+    "cross_targets": 9,
+    "determinism_consistent": 9,
+    "replay_cost_usd": 0.0,
+    "self_replay_solved": 7,
+    "valid_routines": 7
+  },
+  "coverage": {
+    "seed_rate": 0.875,
+    "templates": 8,
+    "valid_routine_rate": 1.0
+  },
+  "groups": 8,
+  "instance_relationship": "same instruction template; AppWorld difficulty variations of one task",
+  "latency_ms": {
+    "baseline_agent_avg": 201028.7,
+    "compiled_replay_avg": 231.7
+  },
+  "measurement_basis": {
+    "cost": "compile estimated from measured tokens; replay ~0 LLM; one baseline solve needed per template",
+    "cross_solves": "measured: routine compiled from source A replayed on a different same-template instance B + B's native evaluator",
+    "latency": "measured wall-clock via libc CLOCK_MONOTONIC (replay) vs measured agent wall-clock (baseline)",
+    "safety_specificity": "measured: each routine replayed on one UNRELATED task; a false solve there would be a specificity failure"
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "pairs_compiled": 7,
+  "per_app": {
+    "phone": {
+      "cross_solved": 0,
+      "cross_total": 2
+    },
+    "spotify": {
+      "cross_solved": 7,
+      "cross_total": 7
+    }
+  },
+  "per_target": [
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "287e338_1",
+      "status": "executed",
+      "target": "287e338_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "287e338_1",
+      "status": "executed",
+      "target": "287e338_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "287e338_1",
+      "status": "executed",
+      "target": "287e338_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "287e338_1",
+      "status": "executed",
+      "target": "27e1026_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "27e1026_1",
+      "status": "executed",
+      "target": "27e1026_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "27e1026_1",
+      "status": "executed",
+      "target": "27e1026_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "27e1026_1",
+      "status": "executed",
+      "target": "27e1026_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "27e1026_1",
+      "status": "executed",
+      "target": "b0a8eae_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "229360a_1",
+      "status": "executed",
+      "target": "229360a_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "229360a_1",
+      "status": "executed",
+      "target": "229360a_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "229360a_1",
+      "status": "executed",
+      "target": "229360a_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "229360a_1",
+      "status": "executed",
+      "target": "ccb4494_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "ccb4494_1",
+      "status": "executed",
+      "target": "ccb4494_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "ccb4494_1",
+      "status": "executed",
+      "target": "ccb4494_2"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "ccb4494_1",
+      "status": "executed",
+      "target": "ccb4494_2"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "ccb4494_1",
+      "status": "executed",
+      "target": "ccb4494_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "ccb4494_1",
+      "status": "executed",
+      "target": "ccb4494_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "ccb4494_1",
+      "status": "executed",
+      "target": "771d8fc_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "771d8fc_1",
+      "status": "executed",
+      "target": "771d8fc_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": false,
+      "source": "771d8fc_1",
+      "status": "executed",
+      "target": "771d8fc_2"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": false,
+      "source": "771d8fc_1",
+      "status": "executed",
+      "target": "771d8fc_2"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": false,
+      "source": "771d8fc_1",
+      "status": "executed",
+      "target": "771d8fc_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": false,
+      "source": "771d8fc_1",
+      "status": "executed",
+      "target": "771d8fc_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "771d8fc_1",
+      "status": "executed",
+      "target": "e7a10f8_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "e7a10f8_1",
+      "status": "executed",
+      "target": "e7a10f8_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "e7a10f8_1",
+      "status": "executed",
+      "target": "e7a10f8_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "e7a10f8_1",
+      "status": "executed",
+      "target": "e7a10f8_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "e7a10f8_1",
+      "status": "executed",
+      "target": "aa8502b_1"
+    },
+    {
+      "repeat": 0,
+      "role": "self",
+      "solved": true,
+      "source": "aa8502b_1",
+      "status": "executed",
+      "target": "aa8502b_1"
+    },
+    {
+      "repeat": 0,
+      "role": "cross",
+      "solved": true,
+      "source": "aa8502b_1",
+      "status": "executed",
+      "target": "aa8502b_3"
+    },
+    {
+      "repeat": 1,
+      "role": "cross",
+      "solved": true,
+      "source": "aa8502b_1",
+      "status": "executed",
+      "target": "aa8502b_3"
+    },
+    {
+      "repeat": 0,
+      "role": "mismatch",
+      "solved": false,
+      "source": "aa8502b_1",
+      "status": "executed",
+      "target": "287e338_1"
+    }
+  ],
+  "repeats_per_cross_target": 2,
+  "safety": {
+    "mismatch_false_solves": 0,
+    "mismatch_replays": 7
+  },
+  "schema_version": "aec.appworld_cross_instance.v2",
+  "self_repair": {
+    "attempted": 1,
+    "improved": 1
+  },
+  "split": "train"
+}

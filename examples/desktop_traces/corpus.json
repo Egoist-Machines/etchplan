@@ -1,0 +1,345 @@
+{
+  "gui_workflows": {
+    "notes_create": [
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Notes\" to activate\ntell application \"System Events\" to tell process \"Notes\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Note\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Groceries\"\ntell application \"System Events\" to keystroke \"\n\"\ntell application \"System Events\" to keystroke \"milk, eggs, bread\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Notes\" to activate\ntell application \"System Events\" to tell process \"Notes\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Note\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Standup\"\ntell application \"System Events\" to keystroke \"\n\"\ntell application \"System Events\" to keystroke \"shipped the parser; next: the binder\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Notes\" to activate\ntell application \"System Events\" to tell process \"Notes\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Note\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Books\"\ntell application \"System Events\" to keystroke \"\n\"\ntell application \"System Events\" to keystroke \"read Dune; finish SICP\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Notes\" to activate\ntell application \"System Events\" to tell process \"Notes\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Note\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Ideas\"\ntell application \"System Events\" to keystroke \"\n\"\ntell application \"System Events\" to keystroke \"compile recurring agent work\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Notes\" to activate\ntell application \"System Events\" to tell process \"Notes\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Note\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Trip\"\ntell application \"System Events\" to keystroke \"\n\"\ntell application \"System Events\" to keystroke \"passport, chargers, tickets\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Notes\" to activate\ntell application \"System Events\" to tell process \"Notes\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Note\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Quotes\"\ntell application \"System Events\" to keystroke \"\n\"\ntell application \"System Events\" to keystroke \"make it work, then make it fast\"",
+        "status": "validated",
+        "violations": []
+      }
+    ],
+    "textedit_save": [
+      {
+        "ops": [
+          "open_app",
+          "keystroke",
+          "select_menu",
+          "set_text_ax",
+          "keystroke"
+        ],
+        "applescript": "tell application \"TextEdit\" to activate\ntell application \"System Events\" to keystroke \"Dear team, the release is out.\"\ntell application \"System Events\" to tell process \"TextEdit\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"Save\u2026\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"TextEdit\" to set value of (first text field whose name is \"Save As:\") to \"release.txt\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "keystroke",
+          "select_menu",
+          "set_text_ax",
+          "keystroke"
+        ],
+        "applescript": "tell application \"TextEdit\" to activate\ntell application \"System Events\" to keystroke \"TODO: fix the flaky test.\"\ntell application \"System Events\" to tell process \"TextEdit\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"Save\u2026\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"TextEdit\" to set value of (first text field whose name is \"Save As:\") to \"todo.txt\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "keystroke",
+          "select_menu",
+          "set_text_ax",
+          "keystroke"
+        ],
+        "applescript": "tell application \"TextEdit\" to activate\ntell application \"System Events\" to keystroke \"Meeting notes for Q3.\"\ntell application \"System Events\" to tell process \"TextEdit\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"Save\u2026\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"TextEdit\" to set value of (first text field whose name is \"Save As:\") to \"q3-notes.txt\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "keystroke",
+          "select_menu",
+          "set_text_ax",
+          "keystroke"
+        ],
+        "applescript": "tell application \"TextEdit\" to activate\ntell application \"System Events\" to keystroke \"Draft of the README intro.\"\ntell application \"System Events\" to tell process \"TextEdit\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"Save\u2026\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"TextEdit\" to set value of (first text field whose name is \"Save As:\") to \"readme-draft.txt\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "keystroke",
+          "select_menu",
+          "set_text_ax",
+          "keystroke"
+        ],
+        "applescript": "tell application \"TextEdit\" to activate\ntell application \"System Events\" to keystroke \"Shopping list for the week.\"\ntell application \"System Events\" to tell process \"TextEdit\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"Save\u2026\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"TextEdit\" to set value of (first text field whose name is \"Save As:\") to \"shopping.txt\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "keystroke",
+          "select_menu",
+          "set_text_ax",
+          "keystroke"
+        ],
+        "applescript": "tell application \"TextEdit\" to activate\ntell application \"System Events\" to keystroke \"Recipe: pour-over coffee.\"\ntell application \"System Events\" to tell process \"TextEdit\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"Save\u2026\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"TextEdit\" to set value of (first text field whose name is \"Save As:\") to \"coffee.txt\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      }
+    ],
+    "reminders_add": [
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Reminders\" to activate\ntell application \"System Events\" to tell process \"Reminders\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Reminder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Call the dentist\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Reminders\" to activate\ntell application \"System Events\" to tell process \"Reminders\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Reminder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Renew the domain\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Reminders\" to activate\ntell application \"System Events\" to tell process \"Reminders\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Reminder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Review the PR\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Reminders\" to activate\ntell application \"System Events\" to tell process \"Reminders\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Reminder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Water the plants\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Reminders\" to activate\ntell application \"System Events\" to tell process \"Reminders\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Reminder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Submit the invoice\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Reminders\" to activate\ntell application \"System Events\" to tell process \"Reminders\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Reminder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to keystroke \"Back up the laptop\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      }
+    ],
+    "finder_new_folder": [
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "click_ax",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Finder\" to activate\ntell application \"System Events\" to tell process \"Finder\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Folder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"Finder\" to click (first text field whose name is \"untitled folder\")\ntell application \"System Events\" to keystroke \"Invoices\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "click_ax",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Finder\" to activate\ntell application \"System Events\" to tell process \"Finder\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Folder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"Finder\" to click (first text field whose name is \"untitled folder\")\ntell application \"System Events\" to keystroke \"Screenshots\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "click_ax",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Finder\" to activate\ntell application \"System Events\" to tell process \"Finder\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Folder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"Finder\" to click (first text field whose name is \"untitled folder\")\ntell application \"System Events\" to keystroke \"2026-Q3\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "click_ax",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Finder\" to activate\ntell application \"System Events\" to tell process \"Finder\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Folder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"Finder\" to click (first text field whose name is \"untitled folder\")\ntell application \"System Events\" to keystroke \"Receipts\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "click_ax",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Finder\" to activate\ntell application \"System Events\" to tell process \"Finder\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Folder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"Finder\" to click (first text field whose name is \"untitled folder\")\ntell application \"System Events\" to keystroke \"Drafts\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      },
+      {
+        "ops": [
+          "open_app",
+          "select_menu",
+          "click_ax",
+          "keystroke",
+          "keystroke"
+        ],
+        "applescript": "tell application \"Finder\" to activate\ntell application \"System Events\" to tell process \"Finder\"\n    click menu bar item \"File\" of menu bar 1\n    click menu item \"New Folder\" of menu 1 of menu bar item \"File\" of menu bar 1\nend tell\ntell application \"System Events\" to tell process \"Finder\" to click (first text field whose name is \"untitled folder\")\ntell application \"System Events\" to keystroke \"Archive\"\ntell application \"System Events\" to keystroke \"\n\"",
+        "status": "validated",
+        "violations": []
+      }
+    ]
+  },
+  "system_readonly": {
+    "applescript": "return system version of (system info)\nreturn system attribute \"sysv\"",
+    "result": {
+      "status": "executed",
+      "returncode": 0,
+      "stdout": "26.5.1",
+      "stderr": "",
+      "executed": true
+    }
+  },
+  "captured": {
+    "recorded_sessions": 6,
+    "traces": 6,
+    "mined_workflows": [
+      {
+        "workflow_hint": "desktop_finder",
+        "support": 3,
+        "steps": [
+          "Finder:open_app",
+          "Finder:select_menu:File>New Folder",
+          "Finder:click_ax:AXTextField:untitled folder",
+          "Finder:keystroke",
+          "Finder:keystroke"
+        ]
+      },
+      {
+        "workflow_hint": "desktop_notes",
+        "support": 3,
+        "steps": [
+          "Notes:open_app",
+          "Notes:select_menu:File>New Note",
+          "Notes:keystroke",
+          "Notes:keystroke",
+          "Notes:keystroke"
+        ]
+      }
+    ],
+    "compiled_plan": {
+      "plan_id": "plan_desktop_notes_create",
+      "nodes": [
+        "mutation_gate",
+        "execute"
+      ],
+      "approval_status": "draft",
+      "replay_status_validate_only": "success",
+      "replay_structured": {
+        "status": "validated",
+        "executed": false
+      }
+    }
+  }
+}

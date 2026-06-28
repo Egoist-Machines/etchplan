@@ -1,0 +1,145 @@
+{
+  "arms": {
+    "baseline": {
+      "agent_wall_ms": 4313586.3,
+      "cached_prompt_tokens": 2168576,
+      "completion_tokens": 252728,
+      "estimated_cost_usd": 12.021298,
+      "prelude_api_calls": 0,
+      "prelude_wall_ms": 0,
+      "prompt_tokens": 2839610,
+      "report_path": "/outputs/appworld_measured_baseline_20260613T143915Z.json",
+      "rounds": 347,
+      "solve_rate": 0.8333,
+      "solved": 25,
+      "tasks_attempted": 30
+    },
+    "handwritten_prelude": {
+      "agent_wall_ms": 3238337.8,
+      "cached_prompt_tokens": 1703424,
+      "completion_tokens": 184831,
+      "estimated_cost_usd": 9.549202,
+      "prelude_api_calls": 60,
+      "prelude_wall_ms": 2584.6,
+      "prompt_tokens": 2333936,
+      "report_path": "/outputs/appworld_measured_handwritten_prelude_20260613T142144Z.json",
+      "rounds": 326,
+      "solve_rate": 1.0,
+      "solved": 30,
+      "tasks_attempted": 30
+    },
+    "prelude_injected": {
+      "agent_wall_ms": 2800360.9,
+      "cached_prompt_tokens": 1211904,
+      "completion_tokens": 156825,
+      "estimated_cost_usd": 7.972617,
+      "prelude_api_calls": 180,
+      "prelude_wall_ms": 4566.6,
+      "prompt_tokens": 1744287,
+      "report_path": "/outputs/appworld_measured_prelude_injected_20260613T141356Z.json",
+      "rounds": 279,
+      "solve_rate": 0.9,
+      "solved": 27,
+      "tasks_attempted": 30
+    }
+  },
+  "artifacts": {
+    "modal_volume": "agent-efficiency-compiler-benchmark-results",
+    "summary_path": "/outputs/appworld_three_arm_20260613T143923Z.json"
+  },
+  "benchmark": "appworld",
+  "created_at": "2026-06-13T14:39:20.172639+00:00",
+  "deltas_vs_baseline": {
+    "handwritten_prelude": {
+      "agent_wall_ms": -1075248.5,
+      "completion_tokens": -67897,
+      "estimated_cost_usd": -2.472096,
+      "prompt_tokens": -505674,
+      "rounds": -21,
+      "solve_rate": 0.1667,
+      "wall_ms_including_prelude": -1072663.9
+    },
+    "prelude_injected": {
+      "agent_wall_ms": -1513225.4,
+      "completion_tokens": -95903,
+      "estimated_cost_usd": -4.048681,
+      "prompt_tokens": -1095323,
+      "rounds": -68,
+      "solve_rate": 0.0667,
+      "wall_ms_including_prelude": -1508658.8
+    }
+  },
+  "eval_size": 30,
+  "eval_split": "dev",
+  "max_rounds": 40,
+  "measurement_basis": {
+    "all_arm_totals": "measured (tokens, rounds, wall-clock, native evaluator verdicts) on the held-out eval tasks",
+    "compiled_task_solving": "not_implemented: the prelude accelerates the agent; no compiled artifact solves tasks alone",
+    "estimated_cost_usd": "estimated from measured tokens at published prices",
+    "no_leakage": "prelude mined from mine tasks; all three arms evaluated on disjoint eval tasks",
+    "prelude_b": "credentials + the specific repeated app APIs' docs + a best-effort pre-performed login; executed in-environment",
+    "prelude_c": "generic credentials + app descriptions; executed in-environment",
+    "single_app_scope": "both splits filtered to one app domain so the mined prelude targets each eval task's app"
+  },
+  "mine_eval_disjoint": true,
+  "mine_size": 30,
+  "mine_split": "train",
+  "mining": {
+    "app_api_call_frequency": {
+      "spotify.follow_artist": 9,
+      "spotify.login": 39,
+      "spotify.show_account": 16,
+      "spotify.show_album_library": 18,
+      "spotify.show_following_artists": 9,
+      "spotify.show_liked_albums": 9,
+      "spotify.show_liked_songs": 17,
+      "spotify.show_playlist_library": 13,
+      "spotify.show_song": 15,
+      "spotify.show_song_library": 14
+    },
+    "basis": "mined_pattern",
+    "compiler": "synthesis_rejected: pattern has unbindable arguments: ['step2.round']",
+    "min_support": 6,
+    "pattern_id": "pattern_3af35549574ee0ed",
+    "patterns_found": 206,
+    "spec_basis": "frequency_of_app_specific_api_calls",
+    "steps": [
+      "spotify.login",
+      "agent_round",
+      "api_docs.show_api_descriptions"
+    ],
+    "support": 6
+  },
+  "mining_marginal_value_b_minus_c": {
+    "agent_wall_ms": -437976.9,
+    "completion_tokens": -28006,
+    "estimated_cost_usd": -1.576585,
+    "prompt_tokens": -589649,
+    "rounds": -47,
+    "solve_rate": -0.1,
+    "wall_ms_including_prelude": -433410.3
+  },
+  "model": "gpt-5.5-2026-04-23",
+  "prelude_spec": {
+    "apis": [
+      "spotify.login",
+      "spotify.show_album_library",
+      "spotify.show_liked_songs",
+      "spotify.show_account",
+      "spotify.show_song",
+      "spotify.show_song_library"
+    ],
+    "apps": [
+      "spotify"
+    ]
+  },
+  "schema_version": "aec.appworld_three_arm.v2",
+  "scoping": {
+    "eval_task_count": 30,
+    "meta_limit": 100,
+    "mine_task_count": 30,
+    "single_app": true,
+    "target_app": "spotify"
+  },
+  "summary_id": "appworld_three_arm_20260613T143923Z"
+}

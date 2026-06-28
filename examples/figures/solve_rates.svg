@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 402" font-family="-apple-system,Segoe UI,Roboto,sans-serif">
+<rect width="860" height="402" fill="#ffffff"/>
+<text x="12" y="28" font-size="16" font-weight="700" fill="#111">Etchplan: cross-instance / held-out solve rates (measured)</text>
+<text x="12" y="48" font-size="11" fill="#555">each bar = solved / total targets, scored by the benchmark&#39;s native evaluator; $0 deterministic replay</text>
+<text x="12" y="64" font-size="11" fill="#999">held-out = sibling instances the repair loop never saw; cross = compile + repair-on-group. Small N — see docs/benchmark-methodology.md</text>
+<text x="12" y="100" font-size="12" font-weight="600" fill="#222">AppWorld — held-out</text>
+<text x="12" y="115" font-size="10" fill="#888">dev · gpt-5.5</text>
+<rect x="340" y="90" width="420" height="22" rx="3" fill="#eee"/>
+<rect x="340" y="90" width="420.0" height="22" rx="3" fill="#2e7d32"/>
+<text x="766" y="106" font-size="11" fill="#333">4/4 (100%)</text>
+<text x="12" y="146" font-size="12" font-weight="600" fill="#222">AppWorld — cross-instance, multi-app</text>
+<text x="12" y="161" font-size="10" fill="#888">dev · gpt-5.5</text>
+<rect x="340" y="136" width="420" height="22" rx="3" fill="#eee"/>
+<rect x="340" y="136" width="420.0" height="22" rx="3" fill="#1565c0"/>
+<text x="766" y="152" font-size="11" fill="#333">10/10 (100%)</text>
+<text x="12" y="192" font-size="12" font-weight="600" fill="#222">AppWorld — cross-instance, scaled</text>
+<text x="12" y="207" font-size="10" fill="#888">train n=120 · gpt-5.5</text>
+<rect x="340" y="182" width="420" height="22" rx="3" fill="#eee"/>
+<rect x="340" y="182" width="326.8" height="22" rx="3" fill="#1565c0"/>
+<text x="766" y="198" font-size="11" fill="#333">7/9 (77.8%)</text>
+<text x="12" y="238" font-size="12" font-weight="600" fill="#222">AppWorld — cross-instance, 2nd model</text>
+<text x="12" y="253" font-size="10" fill="#888">train · gpt-5.4</text>
+<rect x="340" y="228" width="420" height="22" rx="3" fill="#eee"/>
+<rect x="340" y="228" width="315.0" height="22" rx="3" fill="#1565c0"/>
+<text x="766" y="244" font-size="11" fill="#333">6/8 (75%)</text>
+<text x="12" y="284" font-size="12" font-weight="600" fill="#222">WebArena — reddit, held-out</text>
+<text x="12" y="299" font-size="10" fill="#888">gpt-5.5</text>
+<rect x="340" y="274" width="420" height="22" rx="3" fill="#eee"/>
+<rect x="340" y="274" width="420.0" height="22" rx="3" fill="#2e7d32"/>
+<text x="766" y="290" font-size="11" fill="#333">2/2 (100%)</text>
+<text x="12" y="330" font-size="12" font-weight="600" fill="#222">WebArena — shopping/Magento, held-out</text>
+<text x="12" y="345" font-size="10" fill="#888">gpt-5.5</text>
+<rect x="340" y="320" width="420" height="22" rx="3" fill="#eee"/>
+<rect x="340" y="320" width="420.0" height="22" rx="3" fill="#2e7d32"/>
+<text x="766" y="336" font-size="11" fill="#333">4/4 (100%)</text>
+<rect x="340" y="371" width="11" height="11" fill="#2e7d32"/>
+<text x="356" y="380" font-size="11" fill="#333">held-out</text>
+<rect x="430" y="371" width="11" height="11" fill="#1565c0"/>
+<text x="446" y="380" font-size="11" fill="#333">cross-instance</text>
+</svg>

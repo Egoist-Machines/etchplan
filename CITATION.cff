@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Etchplan in your work, please cite it as below."
+title: "Etchplan: compile agent workflows into efficient, safe, auditable execution plans"
+abstract: >-
+  Etchplan ingests an AI agent's execution traces, mines the repeated workflows, and compiles
+  them into guarded, deterministic routines that run behind a fallback to the original agent —
+  so recurring agent work runs at a fraction of the token/latency cost, with an audit trail.
+type: software
+authors:
+  - family-names: Khachaturov
+    given-names: David
+    affiliation: "Egoist Machines, Inc."
+repository-code: "https://github.com/Egoist-Machines/etchplan"
+url: "https://github.com/Egoist-Machines/etchplan"
+license: Apache-2.0
+version: "0.1.0"
+keywords:
+  - ai-agents
+  - llm
+  - compiler
+  - tool-use
+  - agent-traces
+  - trace-mining

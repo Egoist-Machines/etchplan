@@ -1,0 +1,14 @@
+[
+  {
+    "trace_id": "tau_refund_001",
+    "workflow_hint": "support_refund",
+    "started_at": "2026-06-05T13:00:00Z",
+    "ended_at": "2026-06-05T13:00:04Z",
+    "outcome": {"label": "resolved", "score": 1.0, "human_escalated": false},
+    "steps": [
+      {"kind": "user_message", "name": "customer_refund_request", "input": {"message": "Refund order ord_tau_1 for late delivery"}, "output": {}, "cost": {"usd": 0.002, "latency_ms": 100}},
+      {"kind": "tool_call", "name": "orders.get_order", "input": {"order_id": "ord_tau_1"}, "output": {"amount": 18.0, "delivered_late": true}, "cost": {"latency_ms": 150}, "tool": {"name": "orders.get_order", "namespace": "orders", "mutability": "read_only"}},
+      {"kind": "tool_call", "name": "billing.create_refund", "input": {"order_id": "ord_tau_1", "amount": 18.0, "idempotency_key": "refund:ord_tau_1"}, "output": {"refund_id": "rf_tau_1"}, "cost": {"latency_ms": 240}, "tool": {"name": "billing.create_refund", "namespace": "billing", "mutability": "reversible_write", "idempotency_supported": true, "dry_run_supported": true, "undo_supported": true}}
+    ]
+  }
+]

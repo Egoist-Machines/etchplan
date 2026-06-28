@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="41.962013mm"
+   height="41.962013mm"
+   viewBox="0 0 41.962013 41.962013"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   sodipodi:docname="etchplan-logo.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="true"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.6262024"
+     inkscape:cx="68.564649"
+     inkscape:cy="122.67845"
+     inkscape:window-width="1808"
+     inkscape:window-height="1000"
+     inkscape:window-x="0"
+     inkscape:window-y="30"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-100.35758,-19.319984)">
+    <g
+       id="g7">
+      <g
+         id="g3">
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:12.7;stroke-linejoin:round;paint-order:markers fill stroke"
+           id="path2"
+           cx="105"
+           cy="23.962408"
+           r="4.6424236" />
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:12.7;stroke-linejoin:round;paint-order:markers fill stroke"
+           id="path2-3"
+           cx="105"
+           cy="40.300991"
+           r="4.6424236" />
+        <circle
+           style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:12.7;stroke-linejoin:round;paint-order:markers fill stroke"
+           id="path2-2"
+           cx="105"
+           cy="56.639576"
+           r="4.6424236" />
+      </g>
+      <path
+         sodipodi:type="star"
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:12.7;stroke-linejoin:round;paint-order:markers fill stroke"
+         id="path3"
+         inkscape:flatsided="false"
+         sodipodi:sides="3"
+         sodipodi:cx="148.74513"
+         sodipodi:cy="16.975327"
+         sodipodi:r1="6.0852809"
+         sodipodi:r2="3.0426404"
+         sodipodi:arg1="2.0943951"
+         sodipodi:arg2="3.1415927"
+         inkscape:rounded="0"
+         inkscape:randomized="0"
+         d="m 145.70249,22.245334 0,-5.270008 0,-5.270007 4.56396,2.635004 4.56396,2.635004 -4.56396,2.635004 z"
+         inkscape:transform-center-x="-1.5475016"
+         transform="matrix(1.0172086,0,0,1.0172086,-15.175238,23.033544)" />
+      <g
+         id="g6">
+        <path
+           style="fill:none;stroke:#000000;stroke-width:2.64583;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="m 109.64242,23.962408 c 10.74473,-0.39408 12.86459,17.117795 23.39217,16.338584"
+           id="path4"
+           sodipodi:nodetypes="cc" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:2.64583;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="m 109.64242,40.300992 h 23.39217"
+           id="path5" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:2.64583;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           d="m 109.64242,56.639576 c 10.74473,0.39408 12.86459,-17.117795 23.39217,-16.338584"
+           id="path4-0"
+           sodipodi:nodetypes="cc" />
+      </g>
+    </g>
+  </g>
+</svg>

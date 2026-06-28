@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Etchplan social preview">
+  <title>Etchplan: compile repeated agent work into $0 deterministic routines</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0E1B2E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="6" fill="url(#accent)"/>
+
+  <!-- Mark: agent steps converging into one compiled routine. -->
+  <g transform="translate(372,150) scale(1.25)" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M30 38 C70 38, 70 75, 96 75" opacity="0.55"/>
+    <path d="M30 75 C70 75, 70 75, 96 75" opacity="0.85"/>
+    <path d="M30 112 C70 112, 70 75, 96 75" opacity="0.55"/>
+    <line x1="96" y1="75" x2="128" y2="75" stroke-width="9"/>
+  </g>
+  <g transform="translate(372,150) scale(1.25)" fill="url(#accent)">
+    <circle cx="30" cy="38" r="7.5"/>
+    <circle cx="30" cy="75" r="7.5"/>
+    <circle cx="30" cy="112" r="7.5"/>
+    <path d="M126 62 L150 75 L126 88 Z"/>
+  </g>
+  <text x="560" y="290" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="120" font-weight="800" letter-spacing="-5" fill="#F8FAFC">Etchplan</text>
+
+  <text x="640" y="392" text-anchor="middle" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="36" font-weight="500" fill="#CBD5E1">Compile your agent's repeated workflows into deterministic routines.</text>
+
+  <text x="640" y="476" text-anchor="middle" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#E2E8F0"><tspan fill="#22D3EE">$0</tspan> replay<tspan fill="#475569">&#160;&#160;·&#160;&#160;</tspan><tspan fill="#22D3EE">~580×</tspan> faster<tspan fill="#475569">&#160;&#160;·&#160;&#160;</tspan>always behind a fallback</text>
+
+  <text x="640" y="566" text-anchor="middle" font-family="'Inter','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="26" font-weight="500" fill="#64748B">Apache-2.0&#160;&#160;·&#160;&#160;local-first&#160;&#160;·&#160;&#160;Egoist Machines</text>
+</svg>

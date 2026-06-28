@@ -1,0 +1,105 @@
+# Etchplan publishes to PyPI as `etchplan` (`pip install etchplan`); the CLI is `etch`.
+# This project (0.1.0) is the runnable source package; build and publish via the release
+# workflow (tag `v0.1.0` -> trusted-publisher upload). See .github/workflows/release.yml.
+[project]
+name = "etchplan"
+version = "0.1.0"
+description = "Compile an AI agent's repeated workflows into deterministic, auditable routines that replay at $0, with a fallback to the agent."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Egoist Machines, Inc." }]
+keywords = ["ai-agents", "llm", "compiler", "tool-use", "agent-traces", "trace-mining"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Compilers",
+]
+dependencies = [
+  "pydantic>=2.7.0",
+  "pyyaml>=6.0.1",
+  "typer>=0.12.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Egoist-Machines/etchplan"
+Source = "https://github.com/Egoist-Machines/etchplan"
+Issues = "https://github.com/Egoist-Machines/etchplan/issues"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+  "ruff>=0.6.0",
+]
+mcp = [
+  "mcp>=1.2.0",
+]
+llm = [
+  "openai>=1.2.0",
+]
+# Live macOS GUI capture (`etch desktop capture`). The capture converter and the desktop replay path
+# are pure Python and need none of this; only the live recorder does (PyObjC + Accessibility, macOS).
+desktop = [
+  "pyobjc-framework-Quartz>=10.0; sys_platform == 'darwin'",
+  "pyobjc-framework-Cocoa>=10.0; sys_platform == 'darwin'",
+  "pyobjc-framework-ApplicationServices>=10.0; sys_platform == 'darwin'",
+]
+# Live browser replay (`browser_registry_live`, Playwright driver). Capture, mining, and validate-only
+# replay are pure Python; only the live driver needs this (plus `playwright install chromium`).
+browser = [
+  "playwright>=1.40.0",
+]
+
+[project.scripts]
+etch = "etchplan_cli.main:app"
+etchplan-mcp = "etchplan_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = [
+  "packages/etchplan-actions/etchplan_actions",
+  "packages/etchplan-cli/etchplan_cli",
+  "packages/etchplan-compiler/etchplan_compiler",
+  "packages/etchplan-core/etchplan_core",
+  "packages/etchplan-evals/etchplan_evals",
+  "packages/etchplan-ingest/etchplan_ingest",
+  "packages/etchplan-mcp/etchplan_mcp",
+  "packages/etchplan-miner/etchplan_miner",
+  "packages/etchplan-runtime/etchplan_runtime",
+  "packages/etchplan-store/etchplan_store",
+  "packages/etchplan-validator/etchplan_validator",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [
+  "packages/etchplan-actions",
+  "packages/etchplan-cli",
+  "packages/etchplan-compiler",
+  "packages/etchplan-core",
+  "packages/etchplan-evals",
+  "packages/etchplan-ingest",
+  "packages/etchplan-miner",
+  "packages/etchplan-runtime",
+  "packages/etchplan-store",
+  "packages/etchplan-validator",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+# Catch real bugs (F, B) and keep imports/idioms tidy (I, UP); E/W for basic style.
+# E501 (line length) is intentionally off: parts of the codebase (e.g. generated
+# reference plans) use long lines on purpose.
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]

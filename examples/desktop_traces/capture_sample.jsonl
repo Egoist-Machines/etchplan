@@ -1,0 +1,30 @@
+{"session_id": "notes_0", "etchplan_ts": "2026-06-20T10:00:00+00:00", "kind": "app_activate", "app": "Notes"}
+{"session_id": "notes_0", "etchplan_ts": "2026-06-20T10:01:00+00:00", "kind": "click", "app": "Notes", "ax_role": "AXMenuItem", "ax_name": "New Note", "menu_path": ["File", "New Note"], "x": 64.0, "y": 12.0}
+{"session_id": "notes_0", "etchplan_ts": "2026-06-20T10:02:00+00:00", "kind": "type", "app": "Notes", "text": "Groceries"}
+{"session_id": "notes_0", "etchplan_ts": "2026-06-20T10:03:00+00:00", "kind": "key", "app": "Notes", "key": "Return"}
+{"session_id": "notes_0", "etchplan_ts": "2026-06-20T10:04:00+00:00", "kind": "type", "app": "Notes", "text": "milk, eggs, bread"}
+{"session_id": "notes_1", "etchplan_ts": "2026-06-20T10:00:00+00:00", "kind": "app_activate", "app": "Notes"}
+{"session_id": "notes_1", "etchplan_ts": "2026-06-20T10:01:00+00:00", "kind": "click", "app": "Notes", "ax_role": "AXMenuItem", "ax_name": "New Note", "menu_path": ["File", "New Note"], "x": 64.0, "y": 12.0}
+{"session_id": "notes_1", "etchplan_ts": "2026-06-20T10:02:00+00:00", "kind": "type", "app": "Notes", "text": "Standup"}
+{"session_id": "notes_1", "etchplan_ts": "2026-06-20T10:03:00+00:00", "kind": "key", "app": "Notes", "key": "Return"}
+{"session_id": "notes_1", "etchplan_ts": "2026-06-20T10:04:00+00:00", "kind": "type", "app": "Notes", "text": "shipped the parser; next: the binder"}
+{"session_id": "notes_2", "etchplan_ts": "2026-06-20T10:00:00+00:00", "kind": "app_activate", "app": "Notes"}
+{"session_id": "notes_2", "etchplan_ts": "2026-06-20T10:01:00+00:00", "kind": "click", "app": "Notes", "ax_role": "AXMenuItem", "ax_name": "New Note", "menu_path": ["File", "New Note"], "x": 64.0, "y": 12.0}
+{"session_id": "notes_2", "etchplan_ts": "2026-06-20T10:02:00+00:00", "kind": "type", "app": "Notes", "text": "Books"}
+{"session_id": "notes_2", "etchplan_ts": "2026-06-20T10:03:00+00:00", "kind": "key", "app": "Notes", "key": "Return"}
+{"session_id": "notes_2", "etchplan_ts": "2026-06-20T10:04:00+00:00", "kind": "type", "app": "Notes", "text": "read Dune; finish SICP"}
+{"session_id": "finder_0", "etchplan_ts": "2026-06-20T10:00:00+00:00", "kind": "app_activate", "app": "Finder"}
+{"session_id": "finder_0", "etchplan_ts": "2026-06-20T10:01:00+00:00", "kind": "click", "app": "Finder", "ax_role": "AXMenuItem", "ax_name": "New Folder", "menu_path": ["File", "New Folder"], "x": 80.0, "y": 12.0}
+{"session_id": "finder_0", "etchplan_ts": "2026-06-20T10:02:00+00:00", "kind": "click", "app": "Finder", "ax_role": "AXTextField", "ax_name": "untitled folder", "x": 420.0, "y": 300.0}
+{"session_id": "finder_0", "etchplan_ts": "2026-06-20T10:03:00+00:00", "kind": "type", "app": "Finder", "text": "Invoices"}
+{"session_id": "finder_0", "etchplan_ts": "2026-06-20T10:04:00+00:00", "kind": "key", "app": "Finder", "key": "Return"}
+{"session_id": "finder_1", "etchplan_ts": "2026-06-20T10:00:00+00:00", "kind": "app_activate", "app": "Finder"}
+{"session_id": "finder_1", "etchplan_ts": "2026-06-20T10:01:00+00:00", "kind": "click", "app": "Finder", "ax_role": "AXMenuItem", "ax_name": "New Folder", "menu_path": ["File", "New Folder"], "x": 80.0, "y": 12.0}
+{"session_id": "finder_1", "etchplan_ts": "2026-06-20T10:02:00+00:00", "kind": "click", "app": "Finder", "ax_role": "AXTextField", "ax_name": "untitled folder", "x": 420.0, "y": 300.0}
+{"session_id": "finder_1", "etchplan_ts": "2026-06-20T10:03:00+00:00", "kind": "type", "app": "Finder", "text": "Screenshots"}
+{"session_id": "finder_1", "etchplan_ts": "2026-06-20T10:04:00+00:00", "kind": "key", "app": "Finder", "key": "Return"}
+{"session_id": "finder_2", "etchplan_ts": "2026-06-20T10:00:00+00:00", "kind": "app_activate", "app": "Finder"}
+{"session_id": "finder_2", "etchplan_ts": "2026-06-20T10:01:00+00:00", "kind": "click", "app": "Finder", "ax_role": "AXMenuItem", "ax_name": "New Folder", "menu_path": ["File", "New Folder"], "x": 80.0, "y": 12.0}
+{"session_id": "finder_2", "etchplan_ts": "2026-06-20T10:02:00+00:00", "kind": "click", "app": "Finder", "ax_role": "AXTextField", "ax_name": "untitled folder", "x": 420.0, "y": 300.0}
+{"session_id": "finder_2", "etchplan_ts": "2026-06-20T10:03:00+00:00", "kind": "type", "app": "Finder", "text": "2026-Q3"}
+{"session_id": "finder_2", "etchplan_ts": "2026-06-20T10:04:00+00:00", "kind": "key", "app": "Finder", "key": "Return"}
