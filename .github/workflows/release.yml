@@ -1,6 +1,6 @@
 name: Release
 
-# Publishes to PyPI when a version tag (e.g. v0.1.0) is pushed.
+# Publishes to PyPI and cuts a GitHub Release when a version tag (e.g. v0.1.0) is pushed.
 #
 # One-time setup before this can publish:
 #   1. Make the GitHub repo public (or keep private — trusted publishing works either way).
@@ -24,6 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       id-token: write   # OIDC token for PyPI trusted publishing (no stored secret)
+      contents: write   # create the GitHub Release and upload the built wheel + sdist
     steps:
       - uses: actions/checkout@v4
       - name: Install uv
@@ -43,3 +44,16 @@ jobs:
         run: uvx twine check dist/*
       - name: Publish to PyPI
         uses: pypa/gh-action-pypi-publish@release/v1
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Release notes = this version's CHANGELOG section (stop at the next entry or the link refs).
+          notes="$(awk -v ver="${GITHUB_REF_NAME#v}" '
+            $0 ~ "^## \\[" ver "\\]" {flag=1; next}
+            flag && (/^## \[/ || /^\[[^]]+\]: /) {exit}
+            flag {print}
+          ' CHANGELOG.md)"
+          [ -n "$(printf %s "$notes" | tr -d '[:space:]')" ] || notes="Release ${GITHUB_REF_NAME}."
+          printf '%s\n' "$notes" > release-notes.md
+          gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --notes-file release-notes.md dist/*
