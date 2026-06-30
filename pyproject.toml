@@ -1,12 +1,12 @@
 # Etchplan publishes to PyPI as `etchplan` (`pip install etchplan`); the CLI is `etch`.
-# This project (0.1.0) is the runnable source package; build and publish via the release
-# workflow (tag `v0.1.0` -> trusted-publisher upload). See .github/workflows/release.yml.
+# This project (0.1.1) is the runnable source package; build and publish via the release
+# workflow (tag `v0.1.1` -> trusted-publisher upload). See .github/workflows/release.yml.
 [project]
 name = "etchplan"
-version = "0.1.0"
+version = "0.1.1"
 description = "Compile an AI agent's repeated workflows into deterministic, auditable routines that replay at $0, with a fallback to the agent."
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Egoist Machines, Inc." }]
 keywords = ["ai-agents", "llm", "compiler", "tool-use", "agent-traces", "trace-mining"]
@@ -16,6 +16,7 @@ classifiers = [
   "License :: OSI Approved :: Apache Software License",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
   "Topic :: Software Development :: Compilers",
@@ -95,7 +96,7 @@ pythonpath = [
 
 [tool.ruff]
 line-length = 120
-target-version = "py312"
+target-version = "py311"
 
 [tool.ruff.lint]
 # Catch real bugs (F, B) and keep imports/idioms tidy (I, UP); E/W for basic style.

@@ -27,7 +27,7 @@ Reference points: [Agent JIT Compilation](https://arxiv.org/abs/2605.21470) and 
 
 ## Install
 
-Apache-2.0, local-first, Python >= 3.12.
+Apache-2.0, local-first, Python >= 3.11.
 
 ```bash
 pip install etchplan        # or: uv tool install etchplan, pipx install etchplan

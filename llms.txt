@@ -6,7 +6,7 @@ Use _etchplan_ when an agent repeats the same multi-step workflow and you want t
 
 ## Install
 
-Install from PyPI (Apache-2.0, local-first, Python ≥ 3.12):
+Install from PyPI (Apache-2.0, local-first, Python ≥ 3.11):
 
 ```bash
 pip install etchplan    # or run with no install: uvx etchplan <command>

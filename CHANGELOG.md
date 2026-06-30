@@ -6,6 +6,15 @@ All notable changes to _etchplan_ are recorded here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1]
+
+### Fixed
+
+- **Python 3.11 support.** `requires-python` was `>=3.12`, so the published wheels refused to install on
+  Python 3.11 (for example Raspberry Pi OS bookworm, which is where piwheels builds). The package and its
+  full test suite already run on 3.11, so the floor is lowered to `>=3.11` and 3.11 is now in the CI
+  matrix. No code or API change.
+
 ## [0.1.0]
 
 First public release. The full offline loop runs locally at no cost and with no API keys.
@@ -32,5 +41,6 @@ First public release. The full offline loop runs locally at no cost and with no 
 - **Examples.** `toy_refund_agent`, `byo`, `mcp`, `real_traces` (six live-API corpora), and
   `desktop_traces`, plus committed benchmark reports under `examples/benchmark_reports/`.
 
-[Unreleased]: https://github.com/Egoist-Machines/etchplan/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Egoist-Machines/etchplan/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/Egoist-Machines/etchplan/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/Egoist-Machines/etchplan/releases/tag/v0.1.0

@@ -3,7 +3,7 @@ name = "etchplan"
 version = "0.0.1"
 description = "Etchplan — compile agent workflows into efficient, safe, auditable execution plans. (Name reservation; full release coming soon.)"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 authors = [{ name = "Egoist Machines, Inc." }]
 keywords = ["ai-agents", "llm", "compiler", "tool-use", "agent-traces", "trace-mining"]
 classifiers = [
